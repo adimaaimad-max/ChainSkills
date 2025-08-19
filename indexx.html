@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<title>Sito Protetto</title>
+<style>
+body { font-family: Arial; text-align: center; margin-top: 100px; }
+#content { display: none; }
+</style>
+</head>
+<body>
+
+<h1>Benvenuto</h1>
+<p>Inserisci il codice per accedere al sito:</p>
+<input type="password" id="password" placeholder="Codice">
+<button onclick="checkPassword()">Accedi</button>
+
+<div id="content">
+<h2>Contenuto Segreto</h2>
+<p>Qui puoi inserire le guide, tutorial o testi che vuoi condividere.</p>
+</div>
+
+<script>
+function checkPassword() {
+const input = document.getElementById('password').value;
+const correctPassword = "cr99zg0"; // cambia qui con il tuo codice
+if(input === correctPassword) {
+document.getElementById('content').style.display = "block";
+} else {
+alert("Codice errato!");
+}
+}
+</script>
+
+</body>
+</html>
